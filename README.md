@@ -11,6 +11,8 @@ Studying software engineering in Germany.<br>
 Probably playing games or working on something random.
 </p>
 
+<p>I also build <a href="https://github.com/Viikly/viikly-space">Viikly Space</a>, my personal website.</p>
+
 <h3>Languages</h3>
 
 <p>
